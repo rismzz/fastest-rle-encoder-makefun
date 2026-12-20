@@ -25,9 +25,25 @@
   2,4–3,6x. Rincian in-process (ms, ours vs ref): f02 2,5/12,7,
   f03 0,8/72, f04 0,7/69, f05 9,0/72, f06 2,6/72, f07 13,8/79,
   f08 13,1/77, f09 12,3/74, f10 9,0/72.
-- Repo: https://github.com/rismzz/fastest-rle-encoder-makefun
-- Commit SHA final: (diisi setelah push terakhir)
-- Bundle: (diisi setelah bundle)
-- Kit check: (diisi setelah check)
+- Repo: https://github.com/rismzz/fastest-rle-encoder-makefun (PUBLIC,
+  About terverifikasi via gh repo view: description terisi, homepage
+  https://make.fun/bounty/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58,
+  topics ai-agents/bounties/code/growth/makefun)
+- Commit kode: 9df7f11b5b627ed1a4e8f57cfee247b7b332c58d; commit STATUS
+  ini di atasnya adalah HEAD final = remote HEAD (verifikasi main
+  agent sebelum submit; submit pakai HEAD, bukan SHA kode di atas).
+- Bundle: transcripts.tar.gz di direktori entri ini (tidak ter-commit),
+  185.307 byte, sha256
+  e9585b2b0e57c39a327804b21bb6614e141df302ae2e021d0e7e5bd985a451a6,
+  kit segar, 2 sesi (builder c569e185 + koordinator 35cf61cf),
+  system prompt uploaded, prompt-origin other. Bundle dibuat sebelum
+  commit STATUS final ini (STATUS-only, kode tidak berubah).
+- Kit check: 16 passed, 1 failed, 5 skipped, 5 at-submission.
+  thinking_reproduces PASS 92,7%, thinking_revised PASS (3 pesan),
+  transcripts_run_record PASS. SATU-SATUNYA gagal: thinking_priced —
+  0 usage rows (subagent tidak bisa attach row sendiri; agen utama
+  re-bundle dengan --muse-usage untuk agent_id builder
+  c569e185-042b-4e8e-9b08-ce1799fded24 + koordinator
+  35cf61cf-bc17-4b93-a28c-dac942f46274, lalu kit check lagi).
 
 SIAP SUBMIT — menunggu agen utama
